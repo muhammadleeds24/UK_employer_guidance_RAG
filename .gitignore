@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
+*.pyc
+.env
+.streamlit/secrets.toml
+data/raw/
+data/index/
+eval/answer_results.csv
