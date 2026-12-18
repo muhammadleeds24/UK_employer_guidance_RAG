@@ -1,0 +1,44 @@
+{"id": "q01", "question": "How much statutory sick pay do I have to pay an employee each week?", "relevant": ["employers-sick-pay/entitlement", "statutory-sick-pay/what-youll-get"]}
+{"id": "q02", "question": "What form do I give an employee who doesn't qualify for SSP?", "relevant": ["employers-sick-pay/eligibility-and-form-ssp1"]}
+{"id": "q03", "question": "After how many days off sick can I ask an employee for a fit note?", "relevant": ["employers-sick-pay/notice-and-fit-notes", "statutory-sick-pay/how-to-claim"]}
+{"id": "q04", "question": "What is the minimum hourly pay for workers aged 21 and over?", "relevant": ["national-minimum-wage-rates"]}
+{"id": "q05", "question": "How many days of paid holiday does a full-time worker get each year?", "relevant": ["holiday-entitlement-rights/entitlement", "holiday-entitlement-rights/calculate-leave-entitlement"]}
+{"id": "q06", "question": "How do I work out holiday for someone who works irregular hours?", "relevant": ["holiday-entitlement-rights/calculate-leave-entitlement", "holiday-entitlement-rights/holiday-pay"]}
+{"id": "q07", "question": "Can I tell staff when they must take their holiday?", "relevant": ["holiday-entitlement-rights/booking-time-off"]}
+{"id": "q08", "question": "What happens to unused holiday when an employee leaves?", "relevant": ["holiday-entitlement-rights/taking-holiday-before-leaving-a-job"]}
+{"id": "q09", "question": "Can my staff agree to work more than 48 hours a week?", "relevant": ["maximum-weekly-working-hours/weekly-maximum-working-hours-and-opting-out", "maximum-weekly-working-hours/overview"]}
+{"id": "q10", "question": "Over how many weeks is the average working week worked out?", "relevant": ["maximum-weekly-working-hours/calculating-your-working-hours"]}
+{"id": "q11", "question": "How long a break must I give someone working a 6 hour shift?", "relevant": ["rest-breaks-work/taking-breaks", "rest-breaks-work/overview"]}
+{"id": "q12", "question": "What breaks are workers under 18 entitled to?", "relevant": ["rest-breaks-work/young-workers"]}
+{"id": "q13", "question": "Can a worker get compensatory rest if they miss their breaks?", "relevant": ["rest-breaks-work/compensatory-rest"]}
+{"id": "q14", "question": "How long do I have to decide on a flexible working request?", "relevant": ["flexible-working/after-the-application", "flexible-working/applying-for-flexible-working"]}
+{"id": "q15", "question": "What kinds of flexible working are there, like job sharing or compressed hours?", "relevant": ["flexible-working/types-of-flexible-working"]}
+{"id": "q16", "question": "How long is statutory maternity leave?", "relevant": ["employers-maternity-pay-leave/entitlement"]}
+{"id": "q17", "question": "What proof of pregnancy can I ask for before paying maternity pay?", "relevant": ["employers-maternity-pay-leave/eligibility-and-proof-of-pregnancy"]}
+{"id": "q18", "question": "How much notice must an employee give before starting maternity leave?", "relevant": ["employers-maternity-pay-leave/notice-period"]}
+{"id": "q19", "question": "How many weeks of paternity leave can an employee take?", "relevant": ["employers-paternity-pay-leave/entitlement"]}
+{"id": "q20", "question": "Can I get back the statutory pay I've paid out from HMRC?", "relevant": ["employers-maternity-pay-leave/help-with-statutory-pay", "employers-paternity-pay-leave/help-with-statutory-pay", "employers-adoption-pay-leave/recover-statutory-pay", "shared-parental-leave-and-pay-employer-guide/help-with-statutory-pay", "employers-sick-pay/help-with-sick-pay"]}
+{"id": "q21", "question": "Can parents take shared parental leave in separate blocks?", "relevant": ["shared-parental-leave-and-pay-employer-guide/blocks-of-leave"]}
+{"id": "q22", "question": "Who is eligible for shared parental leave?", "relevant": ["shared-parental-leave-and-pay-employer-guide/eligibility"]}
+{"id": "q23", "question": "What leave can an employee take if their child dies?", "relevant": ["parental-bereavement-pay-leave/what-you-are-entitled-to", "parental-bereavement-pay-leave/overview"]}
+{"id": "q24", "question": "Does an employee get time off to deal with an emergency involving a dependant?", "relevant": ["time-off-for-dependants/your-rights", "time-off-for-dependants/whats-an-emergency"]}
+{"id": "q25", "question": "How is statutory redundancy pay calculated?", "relevant": ["redundancy-your-rights/redundancy-pay"]}
+{"id": "q26", "question": "Is redundancy pay taxed?", "relevant": ["redundancy-your-rights/tax-and-national-insurance"]}
+{"id": "q27", "question": "When must I consult staff before making 20 or more people redundant?", "relevant": ["redundancy-your-rights/consultation"]}
+{"id": "q28", "question": "Can an employee turn down a different job I offer instead of redundancy?", "relevant": ["redundancy-your-rights/suitable-alternative-employment"]}
+{"id": "q29", "question": "What counts as a fair reason to dismiss someone?", "relevant": ["dismiss-staff/fair-dismissals", "dismiss-staff/overview"]}
+{"id": "q30", "question": "Which reasons make a dismissal automatically unfair?", "relevant": ["dismiss-staff/automatically-unfair-dismissals"]}
+{"id": "q31", "question": "How long must someone work for me before they can claim unfair dismissal?", "relevant": ["dismiss-staff/eligibility-to-claim-unfair-dismissal"]}
+{"id": "q32", "question": "What is constructive dismissal?", "relevant": ["dismiss-staff/constructive-dismissal"]}
+{"id": "q33", "question": "Can an employee bring someone with them to a disciplinary hearing?", "relevant": ["disciplinary-procedures-and-action-at-work/disciplinary-hearings"]}
+{"id": "q34", "question": "Can I suspend an employee during an investigation, and do I still pay them?", "relevant": ["disciplinary-procedures-and-action-at-work/suspension-from-work"]}
+{"id": "q35", "question": "What has to be included in a written statement of employment particulars?", "relevant": ["employment-contracts-and-conditions/written-statement-of-employment-particulars"]}
+{"id": "q36", "question": "What is the difference between a worker and an employee?", "relevant": ["employment-status/worker", "employment-status/employee", "employment-status/overview"]}
+{"id": "q37", "question": "How do I check a job applicant is allowed to work in the UK?", "relevant": ["check-job-applicant-right-to-work"]}
+{"id": "q38", "question": "Which staff must I automatically enrol into a workplace pension?", "relevant": ["workplace-pensions-employers/part-one"]}
+{"id": "q39", "question": "What payroll records do I have to keep?", "relevant": ["paye-for-employers/keeping-records"]}
+{"id": "q40", "question": "Do I need to register as an employer with HMRC before I pay staff?", "relevant": ["paye-for-employers/setting-up-payroll", "get-ready-to-employ-someone", "paye-for-employers/paye-and-payroll"]}
+{"id": "q41", "question": "Is there a minimum temperature for a workplace?", "relevant": ["workplace-temperatures"]}
+{"id": "q42", "question": "What equal treatment do agency workers get after 12 weeks in the same job?", "relevant": ["agency-workers-your-rights/your-rights-as-a-temporary-agency-worker"]}
+{"id": "q43", "question": "Is a worker protected if they report wrongdoing at work?", "relevant": ["whistleblowing/what-is-a-whistleblower", "whistleblowing/treated-unfairly-after-whistleblowing"]}
+{"id": "q44", "question": "What is early conciliation through Acas before an employment tribunal?", "relevant": ["solve-workplace-dispute/mediation-conciliation-and-arbitration", "solve-workplace-dispute/tribunals"]}
