@@ -2,13 +2,12 @@
 
 A retrieval-augmented generation (RAG) assistant that answers UK employers' questions using only official GOV.UK guidance, with citations.
 
-## Plan
+**Status:** Week 1 complete. 26 GOV.UK employer guides, 129 sections (~33,000 words), 246 chunks.
 
-| Week | Branch | Scope |
-|---|---|---|
-| 1 | `week-1-ingestion` | Download GOV.UK guides via the Content API, clean, chunk |
-| 2 | `week-2-retrieval` | BM25, LSA and hybrid retrieval, labelled question set |
-| 3 | `week-3-evaluation` | Retrieval experiments, error analysis |
-| 4 | `week-4-app` | Answer generation (Ollama / Claude), Streamlit chat app, tests |
+```bash
+pip install -r requirements.txt
+python -m src.ingest      # download and clean GOV.UK guidance
+python -m src.chunking    # build chunks
+```
 
-Each week is developed on its own branch and merged into `main` through a pull request.
+Contains public sector information licensed under the Open Government Licence v3.0.
